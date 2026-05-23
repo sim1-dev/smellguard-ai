@@ -1,0 +1,18 @@
+[package]
+name = "smellguard-ai"
+version = "0.1.0"
+edition = "2024"
+autobins = false
+
+[[bin]]
+name = "smellguard"
+path = "src/main.rs"
+
+[[bin]]
+name = "sg"
+path = "src/bin/sg.rs"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+toml = "0.9.8"
